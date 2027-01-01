@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gravelfoclippers.github.io/crimson-desert-fps-shader-fix/sitemap.xml
